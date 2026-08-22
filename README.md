@@ -17,7 +17,7 @@ Siddharth Institute of Engineering and Technology, Puttur
 - **Languages:** Java, JavaScript, HTML, CSS
 - **Backend:** Spring Boot (learning), Firebase
 - **Frontend:** Vanilla JS, React (learning)
-- **Database:** Firestore, MySQL (learning)
+- **Database:** Firestore, MySQL 
 - **Tools:** Git, GitHub, VS Code, Firebase CLI
 
 ---
